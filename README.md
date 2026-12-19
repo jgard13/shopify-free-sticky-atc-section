@@ -55,3 +55,11 @@ No, it needs JSON templates (Online Store 2.0).
 ## License
 
 [MIT](LICENSE). Free for personal and commercial use.
+
+---
+
+## Want to replace $120/month in apps?
+
+This sticky bar is one of ten sections built the same way. The full **Shopify Anti-Apps Pack** adds a comparison table, before/after slider, UGC video carousel, free shipping progress bar, FAQ with SEO schema, countdown bar, trust badges, logo marquee and a 1-click inline upsell: **all 10 native sections for a one-time $19**.
+
+**[Try all 10 live and get the pack → shopify-anti-apps-pack.vercel.app](https://shopify-anti-apps-pack.vercel.app)**
